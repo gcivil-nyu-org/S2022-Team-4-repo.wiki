@@ -1,6 +1,9 @@
 # High-Level Context Diagram
 ![](https://github.com/gcivil-nyu-org/S2022-Team-4-repo/blob/develop/image/Context%20Diagram.jpeg)
+# Data Source
+## Google Maps API
 
+Google Maps API is used to map hardware stores all across New York City dynamically. When a request is made by a user regarding any particular location, a call is made to Google API to retrieve the nearest hardware stores with the best ratings. This allows users to have an idea of all the places where they can find the tools/parts for their work.
 # User Personas
 
 ## User
@@ -21,17 +24,19 @@ As an admin, I want to validate the user's profile. <br />
 As an admin, I want to validate the user services and the points allotted to them.<br /> 
 As an admin, I want to make sure no one violates the speech rules. If one does I can remove him/her.<br /> 
 As an admin, I want to create, edit, and delete the forums.<br /> 
+As an admin, I want to see the analytics of the platform.<br />
 
 ## Conversation in Forum - User
 
 As a user, I want to navigate to the required forum.<br /> 
 As a user, I want to converse with the other users in the forum.<br /> 
 As a user, I want to look into other user's accounts/services.<br /> 
+As a user, I want to be able to report any misconduct in the forum.<br />
 
 ## Authentication - User
 
 As a user, I want to login and sign up.  
-As a user, I want to use third-party to login.  
+As a user, I want to use a third party to log in.  
 
 ## User Center - User 
 
