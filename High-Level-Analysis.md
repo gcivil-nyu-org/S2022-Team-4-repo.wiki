@@ -17,16 +17,16 @@ Firstly, the admin would monitor user accounts and manage subscription levels, s
 
 ## Admin 
 
-As an admin, I want to validate the user's profile. 
-As an admin, I want to validate the user services and the points allotted to them.
-As an admin, I want to make sure no one violates the speech rules. If one does I can remove him/her.
-As an admin, I want to create, edit, and delete the forums.
+As an admin, I want to validate the user's profile. <br /> 
+As an admin, I want to validate the user services and the points allotted to them.<br /> 
+As an admin, I want to make sure no one violates the speech rules. If one does I can remove him/her.<br /> 
+As an admin, I want to create, edit, and delete the forums.<br /> 
 
 ## Conversation in Forum - User
 
-As a user, I want to navigate to the required forum.
-As a user, I want to converse with the other users in the forum.
-As a user, I want to look into other user's account/services.
+As a user, I want to navigate to the required forum.<br /> 
+As a user, I want to converse with the other users in the forum.<br /> 
+As a user, I want to look into other user's account/services.<br /> 
 
 
 
