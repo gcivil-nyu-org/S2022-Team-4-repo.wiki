@@ -26,7 +26,35 @@ As an admin, I want to create, edit, and delete the forums.<br />
 
 As a user, I want to navigate to the required forum.<br /> 
 As a user, I want to converse with the other users in the forum.<br /> 
-As a user, I want to look into other user's account/services.<br /> 
+As a user, I want to look into other user's accounts/services.<br /> 
+
+## Authentication - User
+
+As a user, I want to login and sign up.  
+As a user, I want to use third-party to login.  
+
+## User Center - User 
+
+As a user, I want to select my location.  
+As a user, I want to select my skills.  
+As a user, I want to subscribe to the membership.  
+
+## Searching - User
+
+As a user, I want to search for posts.  
+As a user, I want to search for nearby hardware stores.  
+As a user, I want to search for nearby people.  
+As a user, I want to search for tasks.  
+
+## Request / Offer Service - User
+
+As a user, I want to request home fix helps.  
+As a user, I want to offer home fix helps.  
+
+
+
+
+
 
 
 
