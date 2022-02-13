@@ -11,3 +11,24 @@ Users will be able to register on our platform, manage their accounts,s and opt 
 
 The admin panel will serve as the brain of our entire application. Using it we can set up all the vital information required to use and optimize the platform to our needs. 
 Firstly, the admin would monitor user accounts and manage subscription levels, services as well as rates. Secondly, the administrator would regulate user activity (i.e posts and comments). In addition to that, the admin would review user-reported posts and comments and decide appropriate action. Finally, the admin would assess user feedback and make relevant modifications to the platform.
+
+
+# Epics
+
+## Admin 
+
+As an admin, I want to validate the user's profile. 
+As an admin, I want to validate the user services and the points allotted to them.
+As an admin, I want to make sure no one violates the speech rules. If one does I can remove him/her.
+As an admin, I want to create, edit, and delete the forums.
+
+## Conversation in Forum - User
+
+As a user, I want to navigate to the required forum.
+As a user, I want to converse with the other users in the forum.
+As a user, I want to look into other user's account/services.
+
+
+
+
+
