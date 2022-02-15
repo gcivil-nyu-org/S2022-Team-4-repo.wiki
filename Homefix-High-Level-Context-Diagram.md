@@ -46,7 +46,7 @@ As a user, I want to use a third party to log in.
 
 Users can edit their profiles in the user center. They can also subscribe to the HomeFix membership to earn extra benefits.
 
-As a user, I want to update my location and skills in my profile
+As a user, I want to update my location and skills in my profile.<br/>
 As a user, I want to subscribe to the membership.  
 
 ## Searching - User
