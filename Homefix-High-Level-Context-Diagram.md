@@ -56,14 +56,14 @@ Users can search for different types of information on our platform. They can se
 As a user, I want to search for posts.  
 As a user, I want to search for nearby hardware stores.  
 As a user, I want to search for nearby people.  
-As a user, I want to search for tasks.  
+As a user, I want to search for tasks.
 
-## Request / Offer Service - User
+## Request Services - User
 
-There would be a services center section. Users could post their needs in this section, and others can take up tasks. Posting tasks cost points. Helping people will get reward points.  
+As a user, I want to request home fix helps. Asking for help cost points.  
 
-As a user, I want to request home fix helps.  
-As a user, I want to offer home fix helps.  
+## Offer Services - User
+As a user, I want to offer home fix helps. Offering help rewards points.
 
 
 
