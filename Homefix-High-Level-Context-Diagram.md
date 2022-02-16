@@ -8,7 +8,7 @@ Google Maps API is used to map hardware stores all across New York City dynamica
 
 ## User
 
-Users will be able to register on our platform, manage their accounts,s and opt for a subscription tier. They'll also be facilitated to login using their Google Account. Moreover, they'll be able to post, comment, enter their street address, and based on that view nearby hardware stores. Additionally, users would be able to connect with other users residing in the same neighborhood. Further, users would be divided into two categories - Customer and Provider. The one who requests services is termed as a Customer and a Provider is someone who serves those requests.
+Users will be able to register on our platform, manage their accounts, and opt for a subscription tier. They'll also be facilitated to login using their Google Account. Moreover, they'll be able to post, comment, enter their street address, and based on that view nearby hardware stores. Additionally, users would be able to connect with other users residing in the same neighborhood. Further, users would be divided into two categories - Customer and Provider. The one who requests services is termed as a Customer and a Provider is someone who serves those requests.
 
 ## Admin
 
