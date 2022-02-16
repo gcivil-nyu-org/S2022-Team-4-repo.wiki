@@ -1,5 +1,5 @@
 # High-Level Context Diagram
-![](https://github.com/gcivil-nyu-org/S2022-Team-4-repo/blob/develop/image/Context%20Diagram.jpeg)
+![](https://github.com/gcivil-nyu-org/S2022-Team-4-repo/blob/develop/image/context_diagram.jpeg)
 # Data Source
 ## Google Maps API
 
