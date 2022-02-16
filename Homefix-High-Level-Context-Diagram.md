@@ -1,6 +1,6 @@
 # High-Level Context Diagram
 ![](https://github.com/gcivil-nyu-org/S2022-Team-4-repo/blob/develop/image/context_diagram.jpeg)
-# Data Source
+# External System Persona
 ## Google Maps API
 
 Google Maps API is used to map hardware stores all across New York City dynamically. When a request is made by a user regarding any particular location, a call is made to Google API to retrieve the nearest hardware stores with the best ratings. This allows users to have an idea of all the places where they can find the tools/parts for their work.
