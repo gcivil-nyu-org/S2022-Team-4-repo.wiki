@@ -4,6 +4,9 @@
 
 ![](https://github.com/gcivil-nyu-org/S2022-Team-4-repo/blob/develop/image/signup%20uml.jpeg)
 
+The above UML sequence diagram depicts the flow of registration/signup. The user would be facilitated with two ways to register. For one, the user could simply add in all the details and send a request to the server. The server would then check with the db if the account already exists. If yes, the user would be prompted to enter a new email. If not, the user would be shown an acknowledgment and redirected to the Homepage.
+Secondly, users could use a third-party registration method such as Google Account, Meta, etc. In which if the user account is already registered then the user will be logged in and redirected to the respective Homepage while if the account doesn't already exist then the user will be added to the database and acknowledged about the registration 
+
 ## Login
 
 ![](https://github.com/gcivil-nyu-org/S2022-Team-4-repo/blob/develop/image/login%20uml.png)
