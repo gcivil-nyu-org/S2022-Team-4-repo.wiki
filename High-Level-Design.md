@@ -15,6 +15,8 @@ The Login UML Sequence Diagram shows how the flow of the login. The user is pres
 
 ![](https://github.com/gcivil-nyu-org/S2022-Team-4-repo/blob/develop/image/hardware%20uml.png)
 
+User can search for nearby hardware stores by sending their location and the radius in which they want. Then the frontend would send the request to the backend which would fetch details from Google API. Then again from the list of stores , user can view the detailed infromation of one store by clicking on it which would return the Photos, Phone No and ratings
+
 ## Nearby People
 
 ![](https://github.com/gcivil-nyu-org/S2022-Team-4-repo/blob/develop/image/nearby%20uml.png)
