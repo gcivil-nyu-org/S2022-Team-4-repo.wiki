@@ -35,3 +35,5 @@ Users can search for tasks. They type in task names and select filters in the se
 # Delopyment Diagram
 
 ![](https://github.com/gcivil-nyu-org/S2022-Team-4-repo/blob/develop/image/delopyment%20diagram.jpeg)
+
+The Client would access our application from the web browser. The website request would go to Heroku which hosts our application. Application requires cloud functions and database to satisfy functionalities. We also use Google API to show neaby hardware stores to our users.
