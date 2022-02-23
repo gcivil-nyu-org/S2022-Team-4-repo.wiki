@@ -19,6 +19,8 @@ The Login UML Sequence Diagram shows how the flow of the login. The user is pres
 
 ![](https://github.com/gcivil-nyu-org/S2022-Team-4-repo/blob/develop/image/nearby%20uml.png)
 
+In order to search the nearby people, we offer multiple parameters using which the user can play with to achieve the effective results. So, here we can see that the user is prompted the parameters to select. If the parameters aren't in the required format, then the system shall prompt for the error message and ask the user to enter in the appropriate parameters. Once the proper parameters are validated, the database is invoked by the server in the backend to query for the proper/effective results. Here we shall make use of the sql operations in order to provide the results to the user.
+
 ## Tasks
 
 ![](https://github.com/gcivil-nyu-org/S2022-Team-4-repo/blob/develop/image/task%20uml.png)
