@@ -8,6 +8,7 @@
 
 ![](https://github.com/gcivil-nyu-org/S2022-Team-4-repo/blob/develop/image/login%20uml.png)
 
+The Login UML Sequence Diagram shows how the flow of the login. The user is presented with two ways to log in. One is traditional login with credentials and the other is logging in with third-party accounts(such as Google, Facebook, etc). For the first method, the user is required to fill in the username and password. Then the server validates if the credentials are present in the database or not. If present the user is redirected to the homepage. If not an error message shows "No account registered" and redirects the user to the signup page. However if the user chooses to use third-party login, then the respective API is called to validate the user and if validated, the user is redirected to the homepage else error is displayed.
 # Searching Epic
 
 ## Hardware Stores
