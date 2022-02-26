@@ -55,20 +55,20 @@ commit message should follow the document. e.x. `docs: add develop flows to the 
 
 Click `contribute button` in your individual repository Github page. Then click `open pull request`
 
-![](<https://github.com/hazenoeasy/Gitbook-SDE/.gitbook/assets/Screen Shot 2022-02-26 at 1.04.39 PM.png>)
+![](<https://github.com/hazenoeasy/Gitbook-SDE/blob/master/.gitbook/assets/Screen Shot 2022-02-26 at 1.04.39 PM.png>)
 
 Connect Issues
 
-![](<https://github.com/hazenoeasy/Gitbook-SDE/.gitbook/assets/Screen Shot 2022-02-26 at 1.21.00 PM.png>)
+![](<https://github.com/hazenoeasy/Gitbook-SDE/blob/master/.gitbook/assets/Screen Shot 2022-02-26 at 1.21.00 PM.png>)
 
 ### 7 Review the request
 
 &#x20;Check `pull requests`, if there is no conflict, click merge pull request.
 
-![](<https://github.com/hazenoeasy/Gitbook-SDE/.gitbook/assets/Screen Shot 2022-02-26 at 1.21.24 PM.png>)
+![](<https://github.com/hazenoeasy/Gitbook-SDE/blob/master/.gitbook/assets/Screen Shot 2022-02-26 at 1.21.24 PM.png>)
 
 Rewrite the commit message, add \` close #{issue number}\`, the github bot would detect this issue, and automatically close it.&#x20;
 
-![](<https://github.com/hazenoeasy/Gitbook-SDE/.gitbook/assets/Screen Shot 2022-02-26 at 1.21.41 PM.png>)
+![](<https://github.com/hazenoeasy/Gitbook-SDE/blob/master/.gitbook/assets/Screen Shot 2022-02-26 at 1.21.41 PM.png>)
 
-![](<https://github.com/hazenoeasy/Gitbook-SDE/.gitbook/assets/Screen Shot 2022-02-26 at 1.22.12 PM.png>)
+![](<https://github.com/hazenoeasy/Gitbook-SDE/blob/master/.gitbook/assets/Screen Shot 2022-02-26 at 1.22.12 PM.png>)
