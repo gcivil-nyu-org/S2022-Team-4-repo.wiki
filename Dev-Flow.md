@@ -69,7 +69,7 @@ Connect Issues
 
 ### 7 Peer Review
 
-&#x20;Check `pull requests`, if there is no conflict, click merge pull request.
+Check `pull requests` in the Source Repository, if there is no conflict, click merge pull request.
 
 ![](<https://github.com/hazenoeasy/Gitbook-SDE/blob/master/.gitbook/assets/Screen Shot 2022-02-26 at 1.21.24 PM.png>)
 
