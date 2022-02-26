@@ -1,4 +1,0 @@
-# setup environment
-
-## virtual environment
-
