@@ -47,6 +47,12 @@ run `black .` at the root directory.
 
 ### 5 push to the individual repository.
 
+`git add .`
+
+`git commit -m " "`
+
+`git push`
+
 `https://www.theserverside.com/video/Follow-these-git-commit-message-guidelines`
 
 commit message should follow the document. e.x. `docs: add develop flows to the wiki`.
