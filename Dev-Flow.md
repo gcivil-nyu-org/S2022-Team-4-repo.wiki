@@ -1,22 +1,16 @@
-# wiki
+### 1 Fork the repository into the individual repository.
 
-### 1 fork the repository into the individual repository.
+- Click `Fork` at the right top corner of the page. Then it will show up in your individual repository.
 
-Click the button `fork` at the right top of the page. Then it will show up in your individual repositories.
+- Clone it into the local machine `git clone git@github.com: <your github username>/S2022-Team-4-repo.git`
 
-Clone it into the local machine.
+- Check your branch `git branch -a`
 
-`git clone git@github.com: <your github username>/S2022-Team-4-repo.git`
+### 2 Set up upstream
 
-check your branch.
+- `git remote add upstream https://github.com/gcivil-nyu-org/S2022-Team-4-repo.git`
 
-`git branch -a`
-
-### 2 set up upstream
-
-`git remote add upstream https://github.com/gcivil-nyu-org/S2022-Team-4-repo.git`
-
-`git remote -v`
+- `git remote -v`
 
 ```
 origin	git@github.com:hazenoeasy/S2022-Team-4-repo.git (fetch)
@@ -25,41 +19,43 @@ upstream	https://github.com/gcivil-nyu-org/S2022-Team-4-repo.git (fetch)
 upstream	https://github.com/gcivil-nyu-org/S2022-Team-4-repo.git (push)
 ```
 
-### 3 update fork code
+### 3 Update fork code
 
-To make your code up-to-date with Source Repository, run&#x20;
+To make your code up-to-date with Source Repository, run&#x20; 
 
 `git fetch upstream`
 
-&#x20;it will pull the latest code into the upstream branch.
+&#x20;It will pull the latest code into the upstream branch.
 
-Run`git branch -a` to make sure you are at `develop branch`.
+Run `git branch -a` to make sure you are at `develop` branch.
 
 Then run  `git merge upstream/develop`
 
-### 3 develop in local machine
+### 3 Develop in local machine
 
-### 4 format code
+### 4 Format code
 
-`pip install black` to install the black format tool.
+- `pip install black` to install the black format tool.
 
-run `black .` at the root directory.
+- Run `black .` at the root directory.
 
-### 5 push to the individual repository.
+### 5 Push to the individual repository.
 
-`git add .`
+- `git add .`
 
-`git commit -m " "`
+- `git commit -m " "`
 
-`git push`
+- `git push`
 
-`https://www.theserverside.com/video/Follow-these-git-commit-message-guidelines`
+- `https://www.theserverside.com/video/Follow-these-git-commit-message-guidelines`
 
-commit message should follow the document. e.x. `docs: add develop flows to the wiki`.
+- Standard for commit messages. e.x. `docs: add develop flows to the wiki`.
 
-### 6 create a pull request
+### 6 Create a pull request
 
-Click `contribute button` in your individual repository Github page. Then click `open pull request`
+- Click `Contribute` in your individual repository Github page.
+ 
+- Choose `Open pull request`
 
 ![](<https://github.com/hazenoeasy/Gitbook-SDE/blob/master/.gitbook/assets/Screen Shot 2022-02-26 at 1.04.39 PM.png>)
 
@@ -69,7 +65,7 @@ Connect Issues
 
 ### 7 Peer Review
 
-Check `pull requests` in the Source Repository, if there is no conflict, click merge pull request.
+Check `Pull requests` in the Source Repository, if there is no conflict, click merge pull request.
 
 ![](<https://github.com/hazenoeasy/Gitbook-SDE/blob/master/.gitbook/assets/Screen Shot 2022-02-26 at 1.21.24 PM.png>)
 
