@@ -66,7 +66,7 @@ If you don't want git to track some files, add file name in the `.gitignore` fil
 
 - `git commit -m " "`
 
-- `git push`
+- `git push -u origin develop`
 
 - `https://www.theserverside.com/video/Follow-these-git-commit-message-guidelines`
 
