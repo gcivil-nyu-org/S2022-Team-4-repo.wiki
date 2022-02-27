@@ -27,7 +27,7 @@ To make your code up-to-date with Source Repository, run&#x20;
 
 &#x20;It will pull the latest code into the upstream branch.
 
-Run `git branch -a` to make sure you are at `develop` branch.
+Run `git branch -a` to make sure you are at the `develop` branch.
 
 Then run  `git merge upstream/develop`
 
@@ -37,7 +37,8 @@ Then run  `git merge upstream/develop`
 
 - `virtualenv  venv`
 
-- `source venv/bin/activate`
+- **Mac** `source venv/bin/activate` 
+- **Windows** `venv\Scripts\activate`
 
 - `pip install -r requirements.txt`
 
