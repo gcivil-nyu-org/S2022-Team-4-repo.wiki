@@ -33,7 +33,21 @@ Then run  `git merge upstream/develop`
 
 ### 3 Develop in local machine
 
+- `pip3 install virtualenv`. 
+
+- `virtualenv  venv`
+
+- `source venv/bin/activate`
+
+- `pip install -r requirements.txt`
+
+Then you have installed the virtual environment!
+
+Now you can develop your code.
+
 ### 4 Format code
+
+Before pushing code to the git repository, we need to format our code style.
 
 - `pip install black` to install the black format tool.
 
