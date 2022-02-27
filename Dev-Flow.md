@@ -43,7 +43,11 @@ Then run  `git merge upstream/develop`
 
 Then you have installed the virtual environment!
 
-Now you can develop your code.
+Now you can develop your code!
+
+- `cd home_fix`
+
+- `python manage.py runserver`
 
 ### 4 Format code
 
@@ -52,6 +56,8 @@ Before pushing code to the git repository, we need to format our code style.
 - `pip install black` to install the black format tool.
 
 - Run `black .` at the root directory.
+
+If you don't want git to track some files, add file name in the `.gitignore` file.
 
 ### 5 Push to the individual repository.
 
