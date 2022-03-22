@@ -44,6 +44,11 @@ Then run  `git merge upstream/develop`
 
 - `pip install -r requirements.txt`
 
+- install pre-comment tool `pip install pre-commit`
+
+- install pre-comment hooks. `pre-commit install`. Now it will run black and check flask8 everytime you commit.
+
+
 Then you have installed the virtual environment!
 
 Now you can develop your code!
