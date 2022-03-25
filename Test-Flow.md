@@ -12,4 +12,4 @@
 
 6. run `coverage html`, it will generate a fold `htmlcov`.
 
-7 open `index.html`
+7. open `index.html`
