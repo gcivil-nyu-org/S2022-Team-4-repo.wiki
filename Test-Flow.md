@@ -6,7 +6,7 @@
 
 4. write unit test cases.
 
-5. set sub_app as the target, run coverage `coverage run --source=[sub_app] manage.py test` 
+5. set sub_app as the target, run coverage, like `coverage run --source=users manage.py test` 
 
 6. check test results and fix bugs.
 
